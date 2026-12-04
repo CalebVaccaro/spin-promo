@@ -4,6 +4,8 @@ Make a track promo video: your artwork spinning on black, with a clip of your tr
 
 Everything runs in your browser from a single HTML file. Nothing is uploaded, and there's nothing to install.
 
+![Spin Promo with artwork and a track loaded: the spinning record preview on the left, and clip, look and export controls on the right](docs/screenshot.png)
+
 ## Use it
 
 1. Open `index.html` in Brave, Chrome or Safari.
