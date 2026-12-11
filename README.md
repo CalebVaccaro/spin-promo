@@ -2,13 +2,15 @@
 
 Make a track promo video: your artwork spinning on black, with a clip of your track, exported as an MP4.
 
+**Use it online: https://calebvaccaro.github.io/spin-promo/**
+
 Everything runs in your browser from a single HTML file. Nothing is uploaded, and there's nothing to install.
 
 ![Spin Promo with artwork and a track loaded: the spinning record preview on the left, and clip, look and export controls on the right](docs/screenshot.png)
 
 ## Use it
 
-1. Open `index.html` in Brave, Chrome or Safari.
+1. Open the link above in Brave, Chrome or Safari, or open `index.html` from a copy of this repo.
 2. Drop in your artwork (it's cropped to a centered square) and your track (AIFF, WAV, MP3, M4A, FLAC).
 3. Click or drag on the waveform to pick where the clip starts, and set its length.
 4. Click **Preview clip** to hear it, then **Export MP4**.
